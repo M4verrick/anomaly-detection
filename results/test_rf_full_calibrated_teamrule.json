@@ -1,0 +1,62 @@
+{
+  "model": "rf_full",
+  "rule": "team",
+  "calibrate": true,
+  "frozen": false,
+  "test_batch": "fourth",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "summary": {
+    "mean": {
+      "threshold": 0.8667,
+      "course_score": 0.9387,
+      "macro_auc": 0.9308,
+      "anomaly_auc": 0.9505,
+      "anomaly_brier": 0.043,
+      "auc_0": 0.9505,
+      "auc_1": 0.8694,
+      "auc_2": 0.9247,
+      "auc_3": 0.9832,
+      "auc_4": 0.896,
+      "auc_5": 0.9609,
+      "ap_0": 0.9945,
+      "ap_1": 0.1123,
+      "ap_2": 0.2811,
+      "ap_3": 0.8913,
+      "ap_4": 0.1587,
+      "ap_5": 0.296,
+      "macro_f1": 0.2942,
+      "anomaly_recall": 0.17,
+      "false_alerts_per_1000_normal": 0.0
+    },
+    "std": {
+      "threshold": 0.0289,
+      "course_score": 0.0005,
+      "macro_auc": 0.0002,
+      "anomaly_auc": 0.0009,
+      "anomaly_brier": 0.0002,
+      "auc_0": 0.0009,
+      "auc_1": 0.0103,
+      "auc_2": 0.0016,
+      "auc_3": 0.001,
+      "auc_4": 0.0069,
+      "auc_5": 0.0015,
+      "ap_0": 0.0001,
+      "ap_1": 0.003,
+      "ap_2": 0.011,
+      "ap_3": 0.0029,
+      "ap_4": 0.0168,
+      "ap_5": 0.006,
+      "macro_f1": 0.0201,
+      "anomaly_recall": 0.0265,
+      "false_alerts_per_1000_normal": 0.0
+    }
+  },
+  "course_score_bootstrap_95": [
+    0.9222,
+    0.952
+  ]
+}

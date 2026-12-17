@@ -1,0 +1,62 @@
+{
+  "model": "hgb",
+  "rule": "f1",
+  "calibrate": true,
+  "frozen": false,
+  "test_batch": "fourth",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "summary": {
+    "mean": {
+      "threshold": 0.1773,
+      "course_score": 0.8466,
+      "macro_auc": 0.833,
+      "anomaly_auc": 0.8671,
+      "anomaly_brier": 0.0632,
+      "auc_0": 0.8671,
+      "auc_1": 0.66,
+      "auc_2": 0.8614,
+      "auc_3": 0.9612,
+      "auc_4": 0.7793,
+      "auc_5": 0.8686,
+      "ap_0": 0.9833,
+      "ap_1": 0.0454,
+      "ap_2": 0.1155,
+      "ap_3": 0.8594,
+      "ap_4": 0.0547,
+      "ap_5": 0.0944,
+      "macro_f1": 0.3237,
+      "anomaly_recall": 0.4633,
+      "false_alerts_per_1000_normal": 61.6667
+    },
+    "std": {
+      "threshold": 0.02,
+      "course_score": 0.0,
+      "macro_auc": 0.0,
+      "anomaly_auc": 0.0,
+      "anomaly_brier": 0.0,
+      "auc_0": 0.0,
+      "auc_1": 0.0,
+      "auc_2": 0.0,
+      "auc_3": 0.0,
+      "auc_4": 0.0,
+      "auc_5": 0.0,
+      "ap_0": 0.0,
+      "ap_1": 0.0,
+      "ap_2": 0.0,
+      "ap_3": 0.0,
+      "ap_4": 0.0,
+      "ap_5": 0.0,
+      "macro_f1": 0.0047,
+      "anomaly_recall": 0.0551,
+      "false_alerts_per_1000_normal": 17.9258
+    }
+  },
+  "course_score_bootstrap_95": [
+    0.8127,
+    0.8766
+  ]
+}

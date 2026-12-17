@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+# Course data and anything scored from it stay out of the repository.
+*.npz
+data/
+artifacts/
+.env.*
+!.env.example
+*.csv
+*.parquet
+*.npy
+*.joblib
+*.pkl
+.DS_Store
+dist/
